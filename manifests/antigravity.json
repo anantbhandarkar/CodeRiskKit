@@ -1,0 +1,16 @@
+{
+  "name": "coderiskkit-antigravity",
+  "version": "0.2.1",
+  "copies": [
+    {
+      "source": "shared/AGENTS.md",
+      "destination": "AGENTS.md",
+      "note": "Root project policy."
+    },
+    {
+      "source": "tools/antigravity/AGENTS.md",
+      "destination": "docs/ai-code-risk-review-antigravity-adapter.md",
+      "note": "Adapter notes. Copy into Antigravity project rules only if supported by your setup."
+    }
+  ]
+}

@@ -1,0 +1,16 @@
+{
+  "name": "coderiskkit-claude-code",
+  "version": "0.2.1",
+  "copies": [
+    {
+      "source": "tools/claude-code/CLAUDE.md",
+      "destination": "CLAUDE.md",
+      "note": "Always-on concise project memory."
+    },
+    {
+      "source": "tools/claude-code/.claude/skills/ai-code-risk-review/SKILL.md",
+      "destination": ".claude/skills/ai-code-risk-review/SKILL.md",
+      "note": "Project skill. Directory name determines slash command: /ai-code-risk-review."
+    }
+  ]
+}

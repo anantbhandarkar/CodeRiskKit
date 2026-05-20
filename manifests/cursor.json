@@ -1,0 +1,16 @@
+{
+  "name": "coderiskkit-cursor",
+  "version": "0.2.1",
+  "copies": [
+    {
+      "source": "tools/cursor/.cursor/rules/ai-code-risk-review.mdc",
+      "destination": ".cursor/rules/ai-code-risk-review.mdc",
+      "note": "Preferred Cursor-native project rule."
+    },
+    {
+      "source": "shared/AGENTS.md",
+      "destination": "AGENTS.md",
+      "note": "Optional portable fallback if your Cursor setup reads AGENTS.md."
+    }
+  ]
+}

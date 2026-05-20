@@ -1,0 +1,46 @@
+---
+description: Review AI-generated code for hallucinations, runtime risk, and trust boundaries across React, TypeScript, FastAPI, and Node.js.
+globs:
+  - "**/*.{js,jsx,ts,tsx,py,mjs,cjs}"
+alwaysApply: false
+---
+
+# AI Code Risk Review
+
+Apply this rule when reviewing or accepting AI-generated code.
+
+## Trust Boundary
+
+Do not trust AI-generated code because it compiles or looks plausible. Trust only after evidence:
+
+- files inspected
+- nearby call sites checked
+- typecheck/lint/test/build/runtime command run when relevant
+- unresolved assumptions reported
+
+## Stack Routing
+
+- `**/*.{jsx,tsx}` and UI state/hook work: apply React/JS/TS UI checks.
+- `**/*.ts` shared types, schemas, libraries: apply TypeScript safety checks.
+- `**/*.py` FastAPI/backend work: apply Python/FastAPI checks.
+- Node services, workers, scripts, CLIs: apply Node.js checks.
+
+## Required Review Output
+
+```md
+Risk: Low | Medium | High | Critical
+Trust Level: Static verification enough | Runtime verification required | Human review required | Do not trust yet
+Evidence:
+- Files inspected:
+- Commands run:
+- Runtime checks:
+Findings:
+Unverified Assumptions:
+Required Next Step:
+```
+
+Risk labels must affect escalation: `High` requires human review before merge/deploy, and `Critical` blocks merge/deploy until owner approval and verification evidence are complete.
+
+## Ask Before Proceeding
+
+Ask before changing auth, permissions, payments, migrations, data deletion, secrets, deployment config, or public API contracts.

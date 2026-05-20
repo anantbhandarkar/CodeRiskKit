@@ -1,0 +1,31 @@
+{
+  "name": "coderiskkit-codex",
+  "version": "0.2.1",
+  "copies": [
+    {
+      "source": "shared/AGENTS.md",
+      "destination": "AGENTS.md",
+      "note": "Root policy. Install once at repository root."
+    },
+    {
+      "source": "stacks/react-js-ts/AGENTS.md",
+      "destination": "src/frontend/AGENTS.md",
+      "note": "Adjust destination to the frontend/UI directory."
+    },
+    {
+      "source": "stacks/typescript/AGENTS.md",
+      "destination": "src/types/AGENTS.md",
+      "note": "Adjust destination to shared TypeScript/schema/library directory."
+    },
+    {
+      "source": "stacks/python-fastapi/AGENTS.md",
+      "destination": "src/api/AGENTS.md",
+      "note": "Use for Python/FastAPI API directories."
+    },
+    {
+      "source": "stacks/nodejs/AGENTS.md",
+      "destination": "services/node/AGENTS.md",
+      "note": "Use for Node services, workers, CLIs, or scripts."
+    }
+  ]
+}
